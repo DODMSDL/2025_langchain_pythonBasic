@@ -8,7 +8,6 @@ user_money, coin500, coin100, coin50, coin10 = 0, 0, 0, 0, 0
 # 1) 유저에게 교환할 돈을 입력 받는다 
 user_money = int(input("교환할 돈을 입력하세요 >> "))
 #print(user_money)
-
 # 2) 1번에서 입력한 돈을 500원으로 나누어 몫을 구한다. 나머지도 구한다. 
 coin500 = user_money // 500
 user_money %= 500 #user_money = user_money % 500
