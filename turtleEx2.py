@@ -1,7 +1,6 @@
 import turtle
 import random
 
-
 # 지역변수 : 함수나 모듈내에서 생성된 변수. 그 함수나 모듈이 종료되면 소멸됨.
 
 def screenLeftClick(x,y) : 
@@ -28,7 +27,6 @@ def screenRightClick(x,y) :
     turtle.penup()
     turtle.goto(x, y)
     
-
 # 전역변수 : 현재 파일이 로딩 되어 실행이되면 메모리에 생성, 끝나면 종료
 pSize = 10
 r, g, b = 0.0, 0.0, 0.0
@@ -42,4 +40,3 @@ turtle.onscreenclick(screenMidClick, 2)
 turtle.onscreenclick(screenRightClick, 3)
 
 turtle.done()
-
