@@ -31,15 +31,15 @@ print(trainList)
 # 다음 기차의 수송량이 바로 앞 기차의 수송량과 같다면, curRank  유지(공동순위)
 # 다음 기차의 수송량이 바로 앞 기차의 수송량과 다른다면 totalRank를 1 증가시켜서 이 값으로 갱신
 
-print('기차 이름 \t 총 수송량 \t 순위')
+print('기차 이름 \t\t 총 수송량 \t\t 순위')
 print('---------------------------------------------------------------')
-print(trainList[0][0], '\t\t', trainList[0][1], '\t\t', curRank)
+print(trainList[0][0], '\t\t\t', trainList[0][1], '\t\t\t', curRank)
 
 for i in range(1, len(trainList)) : 
     totalRank += 1
     if trainList[i][1] == trainList[i-1][1] : # 앞 기차와 수송량이 같다면 
-        pass # 수행할 코드 없음
+        pass # 수행할 코드 없음 
     else : 
         curRank = totalRank
         
-    print(trainList[i][0], '\t\t', trainList[i][1], '\t\t', curRank)
+    print(trainList[i][0], '\t\t\t', trainList[i][1], '\t\t\t', curRank)
