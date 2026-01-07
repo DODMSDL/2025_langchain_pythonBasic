@@ -16,7 +16,6 @@
 
 
 # 1. 변수 : 유저 목표금액, 연 이자율, 월 납입금액을 입력 받고
-
 intUserGoal = int(input("적금 목표 금액이 얼마인가요? : "))
 intUserMoney = int(input("얼마씩 넣으실 건가요? : "))
 floatintRate = float(input("연이자율 : "))/100
@@ -35,9 +34,9 @@ while True :
     totalinterest = intUserMoney * floatintRate * (intMonth * (intMonth +1))/24
     result = savedAmount(intUserMoney, totalinterest, intMonth)
     if result >= intUserGoal : 
-        savings = int(result)
+        savings = round(result)
         break
 
 print(f"{intMonth}개월 적금을 들어야 목표금액{intUserGoal:,}원을 넘을 수 있습니다. 적금액 : {savings:,}")
 
-   
+  
