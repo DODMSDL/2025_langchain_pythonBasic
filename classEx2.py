@@ -27,6 +27,8 @@ class Snack :
     def displayInfo(self) :
         print(f"상품명 : {self.productName}, 중량 : {self.weight}g, 가격 : {self.price}원, 꽈자갯수 : {Snack.cnt}")       
     
+    def to_dict(self) :
+        return {"productName" : self.productName, "weight" : self.weight, "price" : self.price, "nutrition" : self.nutrition}
 
 # snack1 = Snack("포카칩",137,1700)
 # snack2 = Snack("스윙칩",124,2780)
