@@ -8,8 +8,6 @@ f = open("data.txt", "r", encoding="utf-8")
 content = ""
 for line in f : 
     content += line.strip()
-    
-
 
 f.close()
 
