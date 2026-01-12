@@ -3,6 +3,8 @@
 # Snack은 displayInfo() 메서드를 가지고있고, displayInfo 메서드를 호출하면 
 # 상품명, 종량, 가격이 출력된다.
 
+import json
+
 class Snack :
     """
     변수(타입)
@@ -29,7 +31,11 @@ class Snack :
     
     def to_dict(self) :
         return {"productName" : self.productName, "weight" : self.weight, "price" : self.price, "nutrition" : self.nutrition}
-
+    
+    def to_json(self, pretty=False) : 
+        return json.dumps(self.to_dict(), ensure_ascii=True, indent = 2 if pretty else None)
+    
+    
 # snack1 = Snack("포카칩",137,1700)
 # snack2 = Snack("스윙칩",124,2780)
 # snack3 = Snack("허니버터칩",60,1500)
